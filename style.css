@@ -1,0 +1,300 @@
+/* ========== RESET + BASE ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  color: #111;
+  background: #fff;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff3366;
+}
+
+.btn-quote {
+  background: #ff3366;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-quote:hover {
+  background: #e6295a;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  max-width: 1440px;
+  width: 100%;
+  min-height: 909px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: #fde2e2;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 400px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-content .highlight {
+  position: relative;
+  display: inline-block;
+  color: #ff3366;
+}
+
+.hero-rating {
+  position: absolute;
+  top: 350px;      
+  right: 240px;    
+  left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 260px;   
+  height: 200px;    
+}
+
+.hero-graphic {
+  position: absolute;
+  top: 200px;      
+  right: 240px;   
+  left: 300px;
+  bottom: 100px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 250px;    
+  height: 150px;   
+
+   
+}
+
+
+
+/* curved underline under "Deserves A Yes" */
+.highlight .underline {
+  position: absolute;
+  left: 0;
+  bottom: -0.25em;
+  width: 100%;
+  height: 0.5em;
+  pointer-events: none;
+}
+
+.hero-desc {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero-buttons .btn {
+  margin-right: 15px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  border-radius: 30px;
+  background: #ff3366;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #e6295a;
+}
+
+.btn-secondary {
+  background: #111;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #333;
+}
+
+.hero-image {
+  flex: 1;
+  max-width: 650px;
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.badge {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ========== FEATURES SECTION ========== */
+.features {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.section-subtitle{
+  text-align: center;
+  font-weight: bold;
+}
+
+.features h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ff3366;
+}
+
+.features h3 {
+  text-align: left;
+}
+
+.features p {
+  text-align: left;
+  margin-top: 10px;
+  color: #555;
+  font-size: 16px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ========== RESPONSIVE BREAKPOINTS ========== */
+@media screen and (max-width: 1200px) {
+  .hero {
+    padding: 40px 60px;
+    min-height: auto;
+  }
+  .hero-content h1 {
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 40px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-content h1 {
+    font-size: 36px;
+  }
+  .hero-buttons .btn {
+    margin: 10px 8px;
+  }
+  .hero-image {
+    max-width: 500px;
+  }
+  .highlight .underline {
+    bottom: -0.3em;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .hero {
+    padding: 20px;
+  }
+  .hero-content h1 {
+    font-size: 28px;
+  }
+  .hero-desc {
+    font-size: 14px;
+  }
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .hero-buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+  .hero-image {
+    max-width: 100%;
+  }
+  .highlight .underline {
+    bottom: -0.2em;
+  }
+}
